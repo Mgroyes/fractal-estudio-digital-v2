@@ -1,0 +1,681 @@
+
+<!-- =====================================================
+     FRACTAL ESTUDIO DIGITAL
+     Nueva landing comercial
+====================================================== -->
+
+<!-- HEADER -->
+<header class="header">
+  <div class="container nav-container">
+
+    <a href="#inicio" class="logo" (click)="closeMenu()">
+      <span class="logo-symbol">F.</span>
+      <span class="logo-text">
+        FRACTAL
+        <small>ESTUDIO DIGITAL</small>
+      </span>
+    </a>
+
+    <button
+      class="menu-toggle"
+      type="button"
+      (click)="toggleMenu()"
+      aria-label="Abrir menú"
+      [attr.aria-expanded]="menuOpen">
+
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="navigation" [class.open]="menuOpen">
+      <a href="#servicios" (click)="closeMenu()">Servicios</a>
+      <a href="#proyectos" (click)="closeMenu()">Proyectos</a>
+      <a href="#nosotros" (click)="closeMenu()">Nosotros</a>
+      <a href="#proceso" (click)="closeMenu()">Proceso</a>
+
+      <button
+        class="nav-cta"
+        type="button"
+        (click)="contactWhatsApp()">
+        Hablemos <span>↗</span>
+      </button>
+    </nav>
+
+  </div>
+</header>
+
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+
+    <div class="hero-glow"></div>
+
+    <div class="container hero-content">
+
+      <div class="hero-copy">
+
+        <div class="eyebrow">
+          <span class="status-dot"></span>
+          ESTUDIO CREATIVO & TECNOLÓGICO
+        </div>
+
+        <h1>
+          Transformamos
+          <span>ideas</span>
+          en experiencias
+          <span class="outline-text">digitales.</span>
+        </h1>
+
+        <p class="hero-description">
+          Diseñamos y desarrollamos soluciones digitales
+          que conectan marcas con personas y convierten
+          oportunidades en crecimiento.
+        </p>
+
+        <div class="hero-actions">
+
+          <a href="#proyectos" class="btn-primary">
+            Explorar proyectos <span>↗</span>
+          </a>
+
+          <button
+            class="btn-secondary"
+            type="button"
+            (click)="contactWhatsApp()">
+            Iniciar un proyecto
+          </button>
+
+        </div>
+
+        <div class="hero-bottom">
+
+          <div class="hero-stat">
+            <strong>01</strong>
+            <span>Diseño estratégico</span>
+          </div>
+
+          <div class="hero-stat">
+            <strong>02</strong>
+            <span>Desarrollo creativo</span>
+          </div>
+
+          <div class="hero-stat">
+            <strong>03</strong>
+            <span>Resultados digitales</span>
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="hero-visual">
+
+        <div class="visual-frame">
+
+          <img
+            src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1100&q=85"
+            alt="Diseño creativo y composición visual"
+            fetchpriority="high">
+
+          <div class="visual-overlay"></div>
+
+          <div class="visual-label">
+            <span>CREATIVITY MEETS TECHNOLOGY</span>
+            <strong>01 / 04</strong>
+          </div>
+
+          <div class="floating-card">
+            <span class="floating-icon">✳</span>
+            <div>
+              <strong>Digital experiences</strong>
+              <small>Ideas made tangible.</small>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="visual-decoration">FRACTAL®</div>
+
+      </div>
+
+    </div>
+
+    <a href="#servicios" class="scroll-indicator">
+      <span></span>
+      SCROLL TO EXPLORE
+    </a>
+
+  </section>
+
+
+  <!-- INTRO -->
+  <section class="intro-section">
+
+    <div class="container intro-grid">
+
+      <span class="section-index">01 / LO QUE HACEMOS</span>
+
+      <div class="intro-content">
+
+        <h2>
+          No hacemos simplemente diseños.
+          <span>Construimos experiencias que generan conexiones.</span>
+        </h2>
+
+        <p>
+          En Fractal combinamos creatividad, estrategia y tecnología
+          para ayudar a empresas, emprendimientos y profesionales
+          a construir una presencia digital sólida.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- SERVICES -->
+  <section class="services-section section-space" id="servicios">
+
+    <div class="container">
+
+      <div class="section-heading">
+
+        <div>
+          <span class="section-index">02 / NUESTROS SERVICIOS</span>
+
+          <h2>
+            Soluciones para
+            <span>evolucionar.</span>
+          </h2>
+        </div>
+
+        <p>
+          Cada proyecto es una oportunidad para transformar
+          una necesidad en una solución digital.
+        </p>
+
+      </div>
+
+
+      <div class="services-grid">
+
+        <article class="service-card service-featured">
+
+          <div class="service-top">
+            <span>01 / DESIGN</span>
+            <span class="service-icon">✳</span>
+          </div>
+
+          <div class="service-image">
+            <img
+              src="https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=900&q=80"
+              alt="Diseño de interfaces digitales"
+              loading="lazy">
+          </div>
+
+          <div class="service-info">
+
+            <h3>Diseño UX/UI</h3>
+
+            <p>
+              Diseñamos experiencias digitales intuitivas,
+              atractivas y centradas en las personas.
+            </p>
+
+            <ul>
+              <li>Diseño de interfaces</li>
+              <li>Experiencia de usuario</li>
+              <li>Prototipos interactivos</li>
+              <li>Identidad visual</li>
+            </ul>
+
+          </div>
+
+        </article>
+
+
+        <article class="service-card">
+
+          <div class="service-top">
+            <span>02 / DEVELOPMENT</span>
+            <span class="service-icon">⌘</span>
+          </div>
+
+          <div class="service-image">
+            <img
+              src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80"
+              alt="Desarrollo de páginas web"
+              loading="lazy">
+          </div>
+
+          <div class="service-info">
+
+            <h3>Desarrollo web</h3>
+
+            <p>
+              Creamos sitios web modernos, rápidos y
+              adaptables a todos los dispositivos.
+            </p>
+
+            <ul>
+              <li>Landing pages</li>
+              <li>Sitios corporativos</li>
+              <li>Tiendas digitales</li>
+              <li>Desarrollo frontend</li>
+            </ul>
+
+          </div>
+
+        </article>
+
+
+        <article class="service-card">
+
+          <div class="service-top">
+            <span>03 / TECHNOLOGY</span>
+            <span class="service-icon">⌘</span>
+          </div>
+
+          <div class="service-image">
+            <img
+              src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80"
+              alt="Dashboard y soluciones tecnológicas"
+              loading="lazy">
+          </div>
+
+          <div class="service-info">
+
+            <h3>Soluciones digitales</h3>
+
+            <p>
+              Desarrollamos herramientas tecnológicas
+              que optimizan procesos y facilitan el crecimiento.
+            </p>
+
+            <ul>
+              <li>Aplicaciones web</li>
+              <li>Paneles administrativos</li>
+              <li>Integraciones API</li>
+              <li>Automatizaciones</li>
+            </ul>
+
+          </div>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- PROJECTS -->
+  <section class="projects-section section-space" id="proyectos">
+
+    <div class="container">
+
+      <div class="section-heading">
+
+        <div>
+          <span class="section-index">03 / TRABAJO SELECCIONADO</span>
+
+          <h2>
+            Ideas que toman
+            <span>forma.</span>
+          </h2>
+        </div>
+
+        <p>
+          Una muestra de nuestra visión creativa
+          y capacidad para construir experiencias digitales.
+        </p>
+
+      </div>
+
+
+      <div class="projects-grid">
+
+        <article class="project-card project-large">
+
+          <div class="project-image">
+
+            <img
+              src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=1400&q=85"
+              alt="Proyecto de diseño web"
+              loading="lazy">
+
+            <span class="project-number">01</span>
+
+          </div>
+
+          <div class="project-details">
+
+            <div>
+              <span>WEB DESIGN / DEVELOPMENT</span>
+              <h3>Experiencias digitales</h3>
+            </div>
+
+            <span class="project-arrow">↗</span>
+
+          </div>
+
+        </article>
+
+
+        <article class="project-card">
+
+          <div class="project-image">
+
+            <img
+              src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=1000&q=85"
+              alt="Proyecto de identidad visual"
+              loading="lazy">
+
+            <span class="project-number">02</span>
+
+          </div>
+
+          <div class="project-details">
+
+            <div>
+              <span>BRANDING / VISUAL DESIGN</span>
+              <h3>Identidad de marca</h3>
+            </div>
+
+            <span class="project-arrow">↗</span>
+
+          </div>
+
+        </article>
+
+
+        <article class="project-card">
+
+          <div class="project-image">
+
+            <img
+              src="https://images.unsplash.com/photo-1559028006-448665bd7c7f?auto=format&fit=crop&w=1000&q=85"
+              alt="Diseño de experiencia digital"
+              loading="lazy">
+
+            <span class="project-number">03</span>
+
+          </div>
+
+          <div class="project-details">
+
+            <div>
+              <span>UX/UI / DIGITAL PRODUCT</span>
+              <h3>Productos digitales</h3>
+            </div>
+
+            <span class="project-arrow">↗</span>
+
+          </div>
+
+        </article>
+
+      </div>
+
+      <p class="projects-note">
+        Imágenes y composiciones demostrativas.
+        Sustituiremos estos ejemplos por proyectos reales de Fractal.
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <!-- ABOUT / DIFFERENTIAL -->
+  <section class="about-section section-space" id="nosotros">
+
+    <div class="container about-grid">
+
+      <div class="about-copy">
+
+        <span class="section-index">04 / NUESTRA ESENCIA</span>
+
+        <h2>
+          Pensamiento creativo.
+          <span>Visión tecnológica.</span>
+          Resultados reales.
+        </h2>
+
+        <p>
+          Creemos que la tecnología tiene el poder de transformar
+          ideas en oportunidades. Por eso unimos diseño,
+          creatividad y desarrollo para construir soluciones
+          digitales con propósito.
+        </p>
+
+        <button
+          class="btn-primary"
+          type="button"
+          (click)="contactWhatsApp()">
+          Conversemos sobre tu idea <span>↗</span>
+        </button>
+
+      </div>
+
+      <div class="about-visual">
+
+        <img
+          src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1100&q=85"
+          alt="Espacio creativo de trabajo"
+          loading="lazy">
+
+        <div class="about-sticker">
+          <span>DESIGN</span>
+          <strong>×</strong>
+          <span>TECHNOLOGY</span>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- PROCESS -->
+  <section class="process-section section-space" id="proceso">
+
+    <div class="container">
+
+      <div class="section-heading">
+
+        <div>
+          <span class="section-index">05 / CÓMO TRABAJAMOS</span>
+
+          <h2>
+            De la idea al
+            <span>resultado.</span>
+          </h2>
+        </div>
+
+        <p>
+          Un proceso claro, colaborativo y enfocado
+          en los objetivos de cada proyecto.
+        </p>
+
+      </div>
+
+
+      <div class="process-grid">
+
+        <article class="process-item">
+          <span>01</span>
+          <h3>Descubrimiento</h3>
+          <p>
+            Conocemos tu negocio, identificamos necesidades
+            y definimos los objetivos.
+          </p>
+        </article>
+
+        <article class="process-item">
+          <span>02</span>
+          <h3>Estrategia y diseño</h3>
+          <p>
+            Construimos la propuesta visual y definimos
+            la experiencia de usuario.
+          </p>
+        </article>
+
+        <article class="process-item">
+          <span>03</span>
+          <h3>Desarrollo</h3>
+          <p>
+            Convertimos el diseño en una solución
+            digital funcional y adaptable.
+          </p>
+        </article>
+
+        <article class="process-item">
+          <span>04</span>
+          <h3>Lanzamiento</h3>
+          <p>
+            Probamos, optimizamos y preparamos
+            el proyecto para su publicación.
+          </p>
+        </article>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- CONTACT -->
+  <section class="contact-section section-space" id="contacto">
+
+    <div class="container contact-container">
+
+      <div class="contact-copy">
+
+        <span class="section-index">06 / HAGAMOS ALGO INCREÍBLE</span>
+
+        <h2>
+          Tu próxima gran idea
+          <span>comienza aquí.</span>
+        </h2>
+
+        <p>
+          Cuéntanos qué tienes en mente.
+          Nosotros te ayudamos a convertirlo en una experiencia digital.
+        </p>
+
+        <div class="contact-direct">
+          <span>¿Prefieres hablar directamente?</span>
+
+          <button
+            type="button"
+            class="contact-link"
+            (click)="contactWhatsApp()">
+            Hablemos por WhatsApp ↗
+          </button>
+        </div>
+
+      </div>
+
+
+      <form class="contact-form" (submit)="sendMessage($event)">
+
+        <label for="name">Nombre completo</label>
+
+        <input
+          id="name"
+          name="name"
+          type="text"
+          placeholder="¿Cómo te llamas?"
+          required>
+
+        <label for="email">Correo electrónico</label>
+
+        <input
+          id="email"
+          name="email"
+          type="email"
+          placeholder="correo@empresa.com"
+          required>
+
+        <label for="service">¿Qué necesitas?</label>
+
+        <select id="service" name="service" required>
+          <option value="">Selecciona un servicio</option>
+          <option value="Diseño UX/UI">Diseño UX/UI</option>
+          <option value="Desarrollo web">Desarrollo web</option>
+          <option value="Soluciones digitales">Soluciones digitales</option>
+          <option value="Identidad visual">Identidad visual</option>
+          <option value="Otro proyecto">Otro proyecto</option>
+        </select>
+
+        <label for="message">Cuéntanos sobre tu proyecto</label>
+
+        <textarea
+          id="message"
+          name="message"
+          rows="4"
+          placeholder="Me gustaría desarrollar..."
+          required></textarea>
+
+        <button type="submit" class="btn-primary form-submit">
+          Enviar mensaje <span>↗</span>
+        </button>
+
+        <small>
+          Al enviar, se abrirá WhatsApp con la información
+          de tu solicitud para que puedas enviarla.
+        </small>
+
+      </form>
+
+    </div>
+
+  </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+  <div class="container">
+
+    <div class="footer-main">
+
+      <a href="#inicio" class="logo footer-logo">
+        <span class="logo-symbol">F.</span>
+
+        <span class="logo-text">
+          FRACTAL
+          <small>ESTUDIO DIGITAL</small>
+        </span>
+      </a>
+
+      <p>
+        Diseñamos el futuro de las ideas.
+        Construimos experiencias digitales.
+      </p>
+
+      <a href="#inicio" class="back-top">VOLVER ARRIBA ↑</a>
+
+    </div>
+
+    <div class="footer-bottom">
+
+      <span>© 2026 FRACTAL ESTUDIO DIGITAL.</span>
+
+      <span>DESIGN · DEVELOPMENT · DIGITAL EXPERIENCES</span>
+
+    </div>
+
+  </div>
+
+</footer>
