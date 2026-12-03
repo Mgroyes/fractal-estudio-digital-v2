@@ -649,6 +649,7 @@
 </main>
 
 
+
 <!-- FOOTER -->
 <footer class="footer">
 
@@ -657,22 +658,69 @@
     <div class="footer-main">
 
       <!-- LOGOTIPO -->
-    <a href="#inicio" class="logo" (click)="closeMenu()">
-      <img
-        src="/images/Logotipo.png"
-        alt="Fractal Estudio Digital"
-        class="logo-image">
-    </a>
+      <a href="#inicio" class="logo" (click)="closeMenu()">
+        <img
+          src="/images/Logotipo.png"
+          alt="Fractal Estudio Digital"
+          class="logo-image">
+      </a>
 
-      <p>
+      <!-- DESCRIPCIÓN -->
+      <p class="footer-description">
         Diseñamos el futuro de las ideas.
         Construimos experiencias digitales.
       </p>
 
-      <a href="#inicio" class="back-top">VOLVER ARRIBA ↑</a>
+      <!-- REDES SOCIALES -->
+      <div class="footer-socials">
+
+        <a
+          href="https://www.behance.net/miguelrodrigu"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Behance"
+          class="social-link behance">
+          <fa-icon [icon]="faBehance"></fa-icon>
+        </a>
+
+        <a
+          href="https://www.linkedin.com/in/miguel-rodr%C3%ADguez-yepes-9715362b4/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn"
+          class="social-link linkedin">
+          <fa-icon [icon]="faLinkedin"></fa-icon>
+        </a>
+
+        <a
+          href="https://github.com/Mgroyes"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub"
+          class="social-link github">
+          <fa-icon [icon]="faGithub"></fa-icon>
+        </a>
+
+        <a
+          href="https://wa.me/573166156506"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="WhatsApp"
+          class="social-link whatsapp">
+          <fa-icon [icon]="faWhatsapp"></fa-icon>
+        </a>
+
+      </div>
+
+      <!-- VOLVER ARRIBA -->
+      <a href="#inicio" class="back-top">
+        VOLVER ARRIBA
+        <fa-icon [icon]="faArrowUp"></fa-icon>
+      </a>
 
     </div>
 
+    <!-- FOOTER INFERIOR -->
     <div class="footer-bottom">
 
       <span>© 2026 FRACTAL ESTUDIO DIGITAL.</span>
@@ -684,3 +732,4 @@
   </div>
 
 </footer>
+

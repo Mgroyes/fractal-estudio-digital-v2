@@ -77,7 +77,7 @@ export class App {
 
   menuOpen = false;
 
-  whatsappNumber = '573000000000';
+  whatsappNumber = '573166156506';
 
   toggleMenu(): void {
     this.menuOpen = !this.menuOpen;
