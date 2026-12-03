@@ -1,17 +1,82 @@
 
 import { Component } from '@angular/core';
+import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
+
+import {
+  faArrowUpRightFromSquare,
+  faArrowRight,
+  faArrowUp,
+  faPalette,
+  faCode,
+  faLaptopCode,
+  faLightbulb,
+  faCircleCheck,
+  faPaintbrush,
+  faLayerGroup,
+  faMobileScreen,
+  faBars,
+  faXmark,
+  faArrowDown,
+  faStar,
+  faRocket,
+  faEnvelope,
+  faGlobe,
+  faPenRuler,
+  faMagnifyingGlass,
+  faWandMagicSparkles,
+  faPaperPlane
+} from '@fortawesome/free-solid-svg-icons';
+
+import {
+  faInstagram,
+  faBehance,
+  faLinkedin,
+  faGithub,
+  faWhatsapp
+} from '@fortawesome/free-brands-svg-icons';
 
 @Component({
   selector: 'app-root',
   standalone: true,
+  imports: [FontAwesomeModule],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
 export class App {
 
+  // ICONOS GENERALES
+  faArrowUpRightFromSquare = faArrowUpRightFromSquare;
+  faArrowRight = faArrowRight;
+  faArrowUp = faArrowUp;
+  faPalette = faPalette;
+  faCode = faCode;
+  faLaptopCode = faLaptopCode;
+  faLightbulb = faLightbulb;
+  faCircleCheck = faCircleCheck;
+  faPaintbrush = faPaintbrush;
+  faLayerGroup = faLayerGroup;
+  faMobileScreen = faMobileScreen;
+  faBars = faBars;
+  faXmark = faXmark;
+  faArrowDown = faArrowDown;
+  faStar = faStar;
+  faRocket = faRocket;
+  faEnvelope = faEnvelope;
+  faGlobe = faGlobe;
+  faPenRuler = faPenRuler;
+  faMagnifyingGlass = faMagnifyingGlass;
+  faWandMagicSparkles = faWandMagicSparkles;
+  faPaperPlane = faPaperPlane;
+
+  // REDES SOCIALES
+  faInstagram = faInstagram;
+  faBehance = faBehance;
+  faLinkedin = faLinkedin;
+  faGithub = faGithub;
+  faWhatsapp = faWhatsapp;
+
   menuOpen = false;
 
-  // Datos de contacto: reemplazar por tu número comercial real.
   whatsappNumber = '573000000000';
 
   toggleMenu(): void {

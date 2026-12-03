@@ -8,12 +8,12 @@
 <header class="header">
   <div class="container nav-container">
 
+    <!-- LOGOTIPO -->
     <a href="#inicio" class="logo" (click)="closeMenu()">
-      <span class="logo-symbol">F.</span>
-      <span class="logo-text">
-        FRACTAL
-        <small>ESTUDIO DIGITAL</small>
-      </span>
+      <img
+        src="/images/Logotipo.png"
+        alt="Fractal Estudio Digital"
+        class="logo-image">
     </a>
 
     <button
@@ -23,8 +23,7 @@
       aria-label="Abrir menú"
       [attr.aria-expanded]="menuOpen">
 
-      <span></span>
-      <span></span>
+      <fa-icon [icon]="menuOpen ? faXmark : faBars"></fa-icon>
     </button>
 
     <nav class="navigation" [class.open]="menuOpen">
@@ -37,12 +36,14 @@
         class="nav-cta"
         type="button"
         (click)="contactWhatsApp()">
-        Hablemos <span>↗</span>
+        Hablemos 
+  <fa-icon [icon]="faPaperPlane"></fa-icon>
       </button>
     </nav>
 
   </div>
 </header>
+
 
 
 <main>
@@ -77,7 +78,8 @@
         <div class="hero-actions">
 
           <a href="#proyectos" class="btn-primary">
-            Explorar proyectos <span>↗</span>
+            Explorar proyectos Enviar mensaje
+  <fa-icon [icon]="faPaperPlane"></fa-icon>
           </a>
 
           <button
@@ -93,17 +95,17 @@
 
           <div class="hero-stat">
             <strong>01</strong>
-            <span>Diseño estratégico</span>
+            <span>Diseño UX/UI</span>
           </div>
 
           <div class="hero-stat">
             <strong>02</strong>
-            <span>Desarrollo creativo</span>
+            <span>Desarrollo Web</span>
           </div>
 
           <div class="hero-stat">
             <strong>03</strong>
-            <span>Resultados digitales</span>
+            <span>Soluciones Digitales</span>
           </div>
 
         </div>
@@ -115,22 +117,22 @@
         <div class="visual-frame">
 
           <img
-            src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1100&q=85"
+            src="images/img-hero2.jpg"
             alt="Diseño creativo y composición visual"
             fetchpriority="high">
 
           <div class="visual-overlay"></div>
 
           <div class="visual-label">
-            <span>CREATIVITY MEETS TECHNOLOGY</span>
-            <strong>01 / 04</strong>
+            <span>LA CREATIVIDAD SE ENCUENTRA CON LA TECNOLOGÍA.</span>
           </div>
 
           <div class="floating-card">
-            <span class="floating-icon">✳</span>
+            <span class="floating-icon"><fa-icon [icon]=" faWandMagicSparkles"></fa-icon></span>
             <div>
-              <strong>Digital experiences</strong>
-              <small>Ideas made tangible.</small>
+              <strong>Experiencias digitales
+              </strong>
+              <small>Ideas hechas realidad.</small>
             </div>
           </div>
 
@@ -144,7 +146,7 @@
 
     <a href="#servicios" class="scroll-indicator">
       <span></span>
-      SCROLL TO EXPLORE
+      EXPLORAR SERVICIOS
     </a>
 
   </section>
@@ -167,7 +169,7 @@
         <p>
           En Fractal combinamos creatividad, estrategia y tecnología
           para ayudar a empresas, emprendimientos y profesionales
-          a construir una presencia digital sólida.
+          a construir una presencia digital.
         </p>
 
       </div>
@@ -206,13 +208,13 @@
         <article class="service-card service-featured">
 
           <div class="service-top">
-            <span>01 / DESIGN</span>
-            <span class="service-icon">✳</span>
+            <span> DISEÑO</span>
+            <fa-icon [icon]="faPalette"></fa-icon>
           </div>
 
           <div class="service-image">
             <img
-              src="https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=900&q=80"
+              src="/images/ux-ui.jpg"
               alt="Diseño de interfaces digitales"
               loading="lazy">
           </div>
@@ -241,13 +243,13 @@
         <article class="service-card">
 
           <div class="service-top">
-            <span>02 / DEVELOPMENT</span>
-            <span class="service-icon">⌘</span>
+            <span>DESARROLLO</span>
+            <fa-icon [icon]="faLaptopCode"></fa-icon>
           </div>
 
           <div class="service-image">
             <img
-              src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80"
+              src="/images/desarrollo.jpg"
               alt="Desarrollo de páginas web"
               loading="lazy">
           </div>
@@ -276,13 +278,13 @@
         <article class="service-card">
 
           <div class="service-top">
-            <span>03 / TECHNOLOGY</span>
-            <span class="service-icon">⌘</span>
+            <span>TECNOLOGÍA</span>
+            <fa-icon [icon]="faCode"></fa-icon>
           </div>
 
           <div class="service-image">
             <img
-              src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80"
+              src="/images/experiencia.jpg"
               alt="Dashboard y soluciones tecnológicas"
               loading="lazy">
           </div>
@@ -322,7 +324,7 @@
       <div class="section-heading">
 
         <div>
-          <span class="section-index">03 / TRABAJO SELECCIONADO</span>
+          <span class="section-index">03 / PROYECTOS DESTACADOS</span>
 
           <h2>
             Ideas que toman
@@ -345,7 +347,7 @@
           <div class="project-image">
 
             <img
-              src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=1400&q=85"
+               src="/images/project1.jpg"
               alt="Proyecto de diseño web"
               loading="lazy">
 
@@ -356,11 +358,13 @@
           <div class="project-details">
 
             <div>
-              <span>WEB DESIGN / DEVELOPMENT</span>
+              <span>DISEÑO WEB / DESARROLLO</span>
               <h3>Experiencias digitales</h3>
             </div>
 
-            <span class="project-arrow">↗</span>
+            <span class="project-arrow">
+  <fa-icon [icon]="faLaptopCode"></fa-icon>
+</span>
 
           </div>
 
@@ -372,7 +376,7 @@
           <div class="project-image">
 
             <img
-              src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=1000&q=85"
+               src="/images/project2.jpg"
               alt="Proyecto de identidad visual"
               loading="lazy">
 
@@ -383,11 +387,13 @@
           <div class="project-details">
 
             <div>
-              <span>BRANDING / VISUAL DESIGN</span>
+              <span>BRANDING / DISEÑO VISUAL</span>
               <h3>Identidad de marca</h3>
             </div>
 
-            <span class="project-arrow">↗</span>
+            <span class="project-arrow">
+              <fa-icon [icon]="faPaintbrush"></fa-icon>
+</span>
 
           </div>
 
@@ -399,7 +405,7 @@
           <div class="project-image">
 
             <img
-              src="https://images.unsplash.com/photo-1559028006-448665bd7c7f?auto=format&fit=crop&w=1000&q=85"
+              src="/images/project3.jpg"
               alt="Diseño de experiencia digital"
               loading="lazy">
 
@@ -410,11 +416,13 @@
           <div class="project-details">
 
             <div>
-              <span>UX/UI / DIGITAL PRODUCT</span>
+              <span>UX/UI / EXPERIENCIA DE USUARIO</span>
               <h3>Productos digitales</h3>
             </div>
 
-            <span class="project-arrow">↗</span>
+            <span class="project-arrow">
+              <fa-icon [icon]="faMobileScreen"></fa-icon>
+            </span>
 
           </div>
 
@@ -422,10 +430,6 @@
 
       </div>
 
-      <p class="projects-note">
-        Imágenes y composiciones demostrativas.
-        Sustituiremos estos ejemplos por proyectos reales de Fractal.
-      </p>
 
     </div>
 
@@ -458,7 +462,8 @@
           class="btn-primary"
           type="button"
           (click)="contactWhatsApp()">
-          Conversemos sobre tu idea <span>↗</span>
+          Conversemos sobre tu idea
+  <fa-icon [icon]="faPaperPlane"></fa-icon>
         </button>
 
       </div>
@@ -466,14 +471,14 @@
       <div class="about-visual">
 
         <img
-          src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1100&q=85"
+          src="images/img-hero.jpg"
           alt="Espacio creativo de trabajo"
           loading="lazy">
 
         <div class="about-sticker">
-          <span>DESIGN</span>
-          <strong>×</strong>
-          <span>TECHNOLOGY</span>
+          <span>DISEÑO</span>
+          <strong>//</strong>
+          <span>TECNOLOGÍA</span>
         </div>
 
       </div>
@@ -578,7 +583,7 @@
             type="button"
             class="contact-link"
             (click)="contactWhatsApp()">
-            Hablemos por WhatsApp ↗
+            Hablemos por whatsapp<fa-icon [icon]="faWhatsapp"></fa-icon>
           </button>
         </div>
 
@@ -626,8 +631,9 @@
           required></textarea>
 
         <button type="submit" class="btn-primary form-submit">
-          Enviar mensaje <span>↗</span>
-        </button>
+  Enviar mensaje
+  <fa-icon [icon]="faPaperPlane"></fa-icon>
+</button>
 
         <small>
           Al enviar, se abrirá WhatsApp con la información
@@ -650,14 +656,13 @@
 
     <div class="footer-main">
 
-      <a href="#inicio" class="logo footer-logo">
-        <span class="logo-symbol">F.</span>
-
-        <span class="logo-text">
-          FRACTAL
-          <small>ESTUDIO DIGITAL</small>
-        </span>
-      </a>
+      <!-- LOGOTIPO -->
+    <a href="#inicio" class="logo" (click)="closeMenu()">
+      <img
+        src="/images/Logotipo.png"
+        alt="Fractal Estudio Digital"
+        class="logo-image">
+    </a>
 
       <p>
         Diseñamos el futuro de las ideas.
