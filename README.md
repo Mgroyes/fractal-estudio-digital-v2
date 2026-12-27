@@ -1,59 +1,106 @@
-# FractalEstudioDigitalV2
+# Fractal Estudio Digital
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.1.2.
+Landing page de **Fractal Estudio Digital**, un estudio de diseño UX/UI, desarrollo web y soluciones digitales. Presenta los servicios, los proyectos y la forma de trabajo del estudio, y lleva a los visitantes a una conversación por WhatsApp.
 
-## Development server
+**Sitio en producción:** https://fractal-estudio-digital-v2.vercel.app
 
-To start a local development server, run:
+## Contenido del sitio
 
-```bash
-ng serve
-```
+Es una sola página, sin rutas. El menú se desplaza a cada sección mediante anclas:
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+| Sección | Ancla | Contenido |
+| --- | --- | --- |
+| Inicio | `#inicio` | Mensaje principal y llamadas a la acción |
+| Lo que hacemos | – | Presentación breve del estudio |
+| Servicios | `#servicios` | Diseño UX/UI, desarrollo web y soluciones digitales |
+| Proyectos | `#proyectos` | Tres áreas de trabajo destacadas |
+| Nosotros | `#nosotros` | Enfoque del estudio |
+| Proceso | `#proceso` | Descubrimiento, estrategia y diseño, desarrollo, lanzamiento |
+| Contacto | `#contacto` | Formulario y enlace directo a WhatsApp |
 
-## Code scaffolding
+El diseño se adapta a escritorio, tableta y móvil, con menú desplegable en pantallas pequeñas. La animación de entrada se desactiva si el usuario prefiere movimiento reducido.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+### Cómo funciona el formulario
 
-```bash
-ng generate component component-name
-```
+No hay backend ni base de datos. Al enviar el formulario, el sitio abre WhatsApp en una pestaña nueva con los datos ya redactados, y es el visitante quien envía el mensaje desde allí.
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## Tecnologías
 
-```bash
-ng generate --help
-```
+- [Angular 22](https://angular.dev) con un componente standalone
+- TypeScript 6
+- CSS propio, sin framework
+- [Font Awesome 7](https://fontawesome.com) para los iconos
+- Google Fonts: DM Sans y Space Grotesk
+- [Vitest](https://vitest.dev) para las pruebas
+- Alojado en [Vercel](https://vercel.com)
 
-## Building
+## Puesta en marcha
 
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+Necesitas Node.js `^22.22.3`, `^24.15.0` o `>=26`, y npm.
 
 ```bash
-ng test
+git clone https://github.com/Mgroyes/fractal-estudio-digital-v2.git
+cd fractal-estudio-digital-v2
+npm ci
+npm start
 ```
 
-## Running end-to-end tests
+Abre http://localhost:4200. La página se recarga al guardar cambios.
 
-For end-to-end (e2e) testing, run:
+## Comandos
 
-```bash
-ng e2e
+| Comando | Qué hace |
+| --- | --- |
+| `npm start` | Inicia el servidor de desarrollo |
+| `npm run build` | Genera la versión de producción |
+| `npm run watch` | Compila en modo desarrollo con cada cambio |
+| `npm test` | Ejecuta las pruebas |
+| `npx prettier --write src` | Da formato al código |
+
+> **Nota:** la prueba `should render title` falla porque todavía busca el título de la plantilla de Angular. Hay que actualizarla en `src/app/app.spec.ts`.
+
+## Estructura
+
+```text
+├── public/
+│   ├── favicon.ico
+│   └── images/          # Logotipo y fotografías
+├── src/
+│   ├── index.html       # Título, descripción y etiquetas Open Graph
+│   ├── main.ts          # Arranque de la aplicación
+│   ├── styles.css       # Estilos globales y fuentes
+│   └── app/
+│       ├── app.ts       # Iconos, menú y envío a WhatsApp
+│       ├── app.html     # Contenido de todas las secciones
+│       ├── app.css      # Colores, diseño y adaptación a pantallas
+│       ├── app.config.ts
+│       └── app.spec.ts  # Pruebas
+└── angular.json         # Configuración de compilación
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+## Qué editar
 
-## Additional Resources
+| Para cambiar | Archivo |
+| --- | --- |
+| Textos, servicios, proyectos y redes sociales | `src/app/app.html` |
+| Número de WhatsApp | `whatsappNumber` en `src/app/app.ts` **y** el enlace del pie de página en `src/app/app.html` |
+| Mensajes predefinidos de WhatsApp | `contactWhatsApp()` y `sendMessage()` en `src/app/app.ts` |
+| Colores | Variables de `:host` en `src/app/app.css`; algunos valores se repiten en `src/styles.css` |
+| Imágenes | `public/images/` |
+| Título y descripción para buscadores y redes | `src/index.html` |
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Para usar un icono nuevo, impórtalo en `src/app/app.ts` y decláralo como propiedad de la clase `App`.
+
+## Despliegue
+
+El sitio es estático y no necesita variables de entorno. `npm run build` deja los archivos listos para publicar en:
+
+```text
+dist/fractal-estudio-digital-v2/browser
+```
+
+La compilación descarga las fuentes de Google, así que requiere conexión a internet. Falla si el paquete inicial supera 1 MB o si los estilos de un componente superan 25 kB.
+
+## Autor
+
+Miguel Rodríguez Yepes: [GitHub](https://github.com/Mgroyes) · [LinkedIn](https://www.linkedin.com/in/miguel-rodr%C3%ADguez-yepes-9715362b4/) · [Behance](https://www.behance.net/miguelrodrigu)
